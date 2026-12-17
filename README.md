@@ -37,4 +37,4 @@ If you use this code in academic work, we would appreciate it if you cite our pa
 R. Kono and K. Fujii, "Mathematical Models for Off-Ball Scoring Prediction in Basketball", in *Machine Learning and Data Mining for Sports Analytics (MLSA 2024)*, CCIS vol. 2460, pp. 41-54, Springer, 2025. [doi:10.1007/978-3-031-86692-0_4](https://doi.org/10.1007/978-3-031-86692-0_4), [arXiv:2406.08749](https://arxiv.org/abs/2406.08749)
 
 ## License
-The original code in this repository is released under the [MIT License](LICENSE). Parts adapted from third-party software are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The tracking data and other data files linked above are not covered by the MIT License.
+The original code in this repository, including the model files in `groundwork/`, is released under the [MIT License](LICENSE). Parts adapted from third-party software are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The NBA tracking and event data (STATS SportVU) and the other files linked above are not part of this repository and are not covered by the MIT License; no licence is granted for them.

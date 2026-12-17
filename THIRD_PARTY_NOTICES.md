@@ -44,7 +44,8 @@ SOFTWARE.
 
 ## Data
 
-The MIT License of this repository covers the code. It does not cover the NBA / STATS SportVU tracking data, event data,
-box score data or court images that the code reads, whether they are downloaded through the links in the README or
-appear in earlier revisions of this repository. Those materials remain subject to the rights and terms of their
-respective owners.
+The MIT License of this repository covers the code and the model files in `groundwork/` (`scoremodel.csv`,
+`transitionmodel.csv`), which were created by the author. It does not cover the NBA tracking, event and box score data
+(STATS SportVU) or the court images that the code reads, whether they are downloaded through the links in the README or
+appear in earlier revisions of this repository (`onballevents_dataset.mat`). No licence is granted for those materials;
+they remain subject to the rights and terms of their respective owners.
